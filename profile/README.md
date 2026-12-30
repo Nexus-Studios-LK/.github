@@ -43,40 +43,56 @@
 <table align="center">
   <tr>
     <td align="center" width="25%">
-      <img src="https://raw.githubusercontent.com/Nexus-Studios-LK/.github/main/assets/dev-kuley.png" width="96" height="96" alt="KuleY (@kuley)" />
+      <a href="https://github.com/KuleY-X">
+        <img src="https://raw.githubusercontent.com/Nexus-Studios-LK/.github/main/assets/dev-kuley.png" width="96" height="96" alt="KuleY" />
+      </a>
       <br />
       <strong>KuleY</strong>
       <br />
-      <code>@kuley</code>
-      <br />
       <sub>Developer</sub>
+      <br />
+      <a href="https://github.com/KuleY-X">
+        <img src="https://img.shields.io/badge/@KuleY--X-0d1117?style=flat-square&logo=github&logoColor=a3e635" alt="GitHub @KuleY-X" />
+      </a>
     </td>
     <td align="center" width="25%">
-      <img src="https://raw.githubusercontent.com/Nexus-Studios-LK/.github/main/assets/dev-mahasona.png" width="96" height="96" alt="Mahasona (@onemanshow2069)" />
+      <a href="https://github.com/sachiya222">
+        <img src="https://raw.githubusercontent.com/Nexus-Studios-LK/.github/main/assets/dev-mahasona.png" width="96" height="96" alt="Mahasona" />
+      </a>
       <br />
       <strong>Mahasona</strong>
       <br />
-      <code>@onemanshow2069</code>
-      <br />
       <sub>Developer</sub>
+      <br />
+      <a href="https://github.com/sachiya222">
+        <img src="https://img.shields.io/badge/@sachiya222-0d1117?style=flat-square&logo=github&logoColor=a3e635" alt="GitHub @sachiya222" />
+      </a>
     </td>
     <td align="center" width="25%">
-      <img src="https://raw.githubusercontent.com/Nexus-Studios-LK/.github/main/assets/dev-crescent.png" width="96" height="96" alt="!ᚳᚱᛖᛋᚳᛖᚾᛏ (@_crescent.xyz)" />
+      <a href="https://github.com/archy9922">
+        <img src="https://raw.githubusercontent.com/Nexus-Studios-LK/.github/main/assets/dev-crescent.png" width="96" height="96" alt="!ᚳᚱᛖᛋᚳᛖᚾᛏ" />
+      </a>
       <br />
       <strong>!ᚳᚱᛖᛋᚳᛖᚾᛏ</strong>
       <br />
-      <code>@_crescent.xyz</code>
-      <br />
       <sub>Developer</sub>
+      <br />
+      <a href="https://github.com/archy9922">
+        <img src="https://img.shields.io/badge/@archy9922-0d1117?style=flat-square&logo=github&logoColor=a3e635" alt="GitHub @archy9922" />
+      </a>
     </td>
     <td align="center" width="25%">
-      <img src="https://raw.githubusercontent.com/Nexus-Studios-LK/.github/main/assets/dev-avary.png" width="96" height="96" alt="A v a r Y (@avary_1k)" />
+      <a href="https://github.com/tharindu-thilakarathne-01">
+        <img src="https://raw.githubusercontent.com/Nexus-Studios-LK/.github/main/assets/dev-avary.png" width="96" height="96" alt="A v a r Y" />
+      </a>
       <br />
       <strong>A v a r Y</strong>
       <br />
-      <code>@avary_1k</code>
-      <br />
       <sub>Developer</sub>
+      <br />
+      <a href="https://github.com/tharindu-thilakarathne-01">
+        <img src="https://img.shields.io/badge/@tharindu--thilakarathne--01-0d1117?style=flat-square&logo=github&logoColor=a3e635" alt="GitHub @tharindu-thilakarathne-01" />
+      </a>
     </td>
   </tr>
 </table>
