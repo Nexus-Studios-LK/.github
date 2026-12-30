@@ -39,7 +39,7 @@
 
 <table align="center">
   <tr>
-    <td align="center" width="25%">
+    <td align="center" width="210">
       <a href="https://github.com/KuleY-X">
         <img src="https://raw.githubusercontent.com/Nexus-Studios-LK/.github/main/assets/dev-kuley.png" width="96" height="96" alt="KuleY" />
       </a>
@@ -51,8 +51,12 @@
       <a href="https://github.com/KuleY-X">
         <img src="https://raw.githubusercontent.com/Nexus-Studios-LK/.github/main/assets/gh-kuley.svg" width="175" alt="GitHub @KuleY-X" />
       </a>
+      <br />
+      <a href="https://discord.com/users/768801670133841930">
+        <img src="https://raw.githubusercontent.com/Nexus-Studios-LK/.github/main/assets/dc-btn.svg" width="175" alt="Discord Profile" />
+      </a>
     </td>
-    <td align="center" width="25%">
+    <td align="center" width="210">
       <a href="https://github.com/sachiya222">
         <img src="https://raw.githubusercontent.com/Nexus-Studios-LK/.github/main/assets/dev-mahasona.png" width="96" height="96" alt="Mahasona" />
       </a>
@@ -64,8 +68,12 @@
       <a href="https://github.com/sachiya222">
         <img src="https://raw.githubusercontent.com/Nexus-Studios-LK/.github/main/assets/gh-sachiya.svg" width="175" alt="GitHub @sachiya222" />
       </a>
+      <br />
+      <a href="https://discord.com/users/475662179719446529">
+        <img src="https://raw.githubusercontent.com/Nexus-Studios-LK/.github/main/assets/dc-btn.svg" width="175" alt="Discord Profile" />
+      </a>
     </td>
-    <td align="center" width="25%">
+    <td align="center" width="210">
       <a href="https://github.com/archy9922">
         <img src="https://raw.githubusercontent.com/Nexus-Studios-LK/.github/main/assets/dev-crescent.png" width="96" height="96" alt="!ᚳᚱᛖᛋᚳᛖᚾᛏ" />
       </a>
@@ -77,8 +85,12 @@
       <a href="https://github.com/archy9922">
         <img src="https://raw.githubusercontent.com/Nexus-Studios-LK/.github/main/assets/gh-archy.svg" width="175" alt="GitHub @archy9922" />
       </a>
+      <br />
+      <a href="https://discord.com/users/772544606989451294">
+        <img src="https://raw.githubusercontent.com/Nexus-Studios-LK/.github/main/assets/dc-btn.svg" width="175" alt="Discord Profile" />
+      </a>
     </td>
-    <td align="center" width="25%">
+    <td align="center" width="210">
       <a href="https://github.com/tharindu-thilakarathne-01">
         <img src="https://raw.githubusercontent.com/Nexus-Studios-LK/.github/main/assets/dev-avary.png" width="96" height="96" alt="A v a r Y" />
       </a>
@@ -89,6 +101,10 @@
       <br /><br />
       <a href="https://github.com/tharindu-thilakarathne-01">
         <img src="https://raw.githubusercontent.com/Nexus-Studios-LK/.github/main/assets/gh-avary.svg" width="175" alt="GitHub @tharindu-thilakarathne-01" />
+      </a>
+      <br />
+      <a href="https://discord.com/users/888612258953973761">
+        <img src="https://raw.githubusercontent.com/Nexus-Studios-LK/.github/main/assets/dc-btn.svg" width="175" alt="Discord Profile" />
       </a>
     </td>
   </tr>
