@@ -34,6 +34,67 @@ At **Nexus Studios**, we blend clean engineering with bold visual craft. From cu
 
 ---
 
+### 👨‍💻 Meet the Developers
+
+<table align="center">
+  <tr>
+    <td align="center" width="25%">
+      <a href="https://discord.com/users/768801670133841930">
+        <img src="https://raw.githubusercontent.com/Nexus-Studios-LK/.github/main/assets/dev-kuley.png" width="96" height="96" alt="KuleY (@kuley)" />
+      </a>
+      <br />
+      <strong>KuleY</strong>
+      <br />
+      <a href="https://discord.com/users/768801670133841930"><code>@kuley</code></a>
+      <br />
+      <sub>Developer</sub>
+      <br />
+      <sub><code>768801670133841930</code></sub>
+    </td>
+    <td align="center" width="25%">
+      <a href="https://discord.com/users/475662179719446529">
+        <img src="https://raw.githubusercontent.com/Nexus-Studios-LK/.github/main/assets/dev-mahasona.png" width="96" height="96" alt="Mahasona (@onemanshow2069)" />
+      </a>
+      <br />
+      <strong>Mahasona</strong>
+      <br />
+      <a href="https://discord.com/users/475662179719446529"><code>@onemanshow2069</code></a>
+      <br />
+      <sub>Developer</sub>
+      <br />
+      <sub><code>475662179719446529</code></sub>
+    </td>
+    <td align="center" width="25%">
+      <a href="https://discord.com/users/772544606989451294">
+        <img src="https://raw.githubusercontent.com/Nexus-Studios-LK/.github/main/assets/dev-crescent.png" width="96" height="96" alt="!ᚳᚱᛖᛋᚳᛖᚾᛏ (@_crescent.xyz)" />
+      </a>
+      <br />
+      <strong>!ᚳᚱᛖᛋᚳᛖᚾᛏ</strong>
+      <br />
+      <a href="https://discord.com/users/772544606989451294"><code>@_crescent.xyz</code></a>
+      <br />
+      <sub>Developer</sub>
+      <br />
+      <sub><code>772544606989451294</code></sub>
+    </td>
+    <td align="center" width="25%">
+      <a href="https://discord.com/users/888612258953973761">
+        <img src="https://raw.githubusercontent.com/Nexus-Studios-LK/.github/main/assets/dev-avary.png" width="96" height="96" alt="A v a r Y (@avary_1k)" />
+      </a>
+      <br />
+      <strong>A v a r Y</strong>
+      <br />
+      <a href="https://discord.com/users/888612258953973761"><code>@avary_1k</code></a>
+      <br />
+      <sub>Developer</sub>
+      <br />
+      <sub><code>888612258953973761</code></sub>
+    </td>
+  </tr>
+</table>
+
+---
+
 ### 🛠️ Tech & Craft
 
 <p>
