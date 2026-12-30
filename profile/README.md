@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Nexus-Comm/.github/main/assets/nexus-banner.png" alt="Nexus Studios Banner" width="100%" />
+  <img src="https://raw.githubusercontent.com/Nexus-Studios-LK/.github/main/assets/nexus-banner.png" alt="Nexus Studios Banner" width="100%" />
   <br /><br />
 
   <h1>Welcome to Nexus Studios</h1>
