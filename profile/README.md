@@ -27,12 +27,9 @@
 
 ### 🚀 What We Build
 
-| Domain | Focus & Capabilities |
-| :--- | :--- |
-| 🌐 **Web Development & UI/UX** | Full-stack web platforms, responsive dashboards, REST/WebSocket backends, and sleek modern interfaces. |
-| 🎮 **Game Development & Multiplayer** | Custom gameplay mechanics, modular server frameworks, live HUD/UI systems, and multiplayer worlds. |
-| 🛒 **Tebex Storefronts & Commerce** | Custom Tebex webstore themes, VIP shop integrations, automated fulfillment, and community commerce tools. |
-| 🌴 **3D Worlds, Bots & Automation** | Browser-based Three.js & Blender 3D experiences, Discord bots, deployment pipelines, and security tooling. |
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Nexus-Studios-LK/.github/main/assets/nexus-pillars.svg" alt="What We Build — Web Development, Game Dev & 3D Worlds, Tebex Storefronts, Bots & Automation" width="100%" />
+</p>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/Nexus-Studios-LK/.github/main/assets/nexus-divider.svg" alt="" width="100%" />
@@ -50,9 +47,9 @@
       <strong>KuleY</strong>
       <br />
       <sub>Developer</sub>
-      <br />
+      <br /><br />
       <a href="https://github.com/KuleY-X">
-        <img src="https://img.shields.io/badge/@KuleY--X-0d1117?style=flat-square&logo=github&logoColor=a3e635" alt="GitHub @KuleY-X" />
+        <img src="https://raw.githubusercontent.com/Nexus-Studios-LK/.github/main/assets/gh-kuley.svg" width="175" alt="GitHub @KuleY-X" />
       </a>
     </td>
     <td align="center" width="25%">
@@ -63,9 +60,9 @@
       <strong>Mahasona</strong>
       <br />
       <sub>Developer</sub>
-      <br />
+      <br /><br />
       <a href="https://github.com/sachiya222">
-        <img src="https://img.shields.io/badge/@sachiya222-0d1117?style=flat-square&logo=github&logoColor=a3e635" alt="GitHub @sachiya222" />
+        <img src="https://raw.githubusercontent.com/Nexus-Studios-LK/.github/main/assets/gh-sachiya.svg" width="175" alt="GitHub @sachiya222" />
       </a>
     </td>
     <td align="center" width="25%">
@@ -76,9 +73,9 @@
       <strong>!ᚳᚱᛖᛋᚳᛖᚾᛏ</strong>
       <br />
       <sub>Developer</sub>
-      <br />
+      <br /><br />
       <a href="https://github.com/archy9922">
-        <img src="https://img.shields.io/badge/@archy9922-0d1117?style=flat-square&logo=github&logoColor=a3e635" alt="GitHub @archy9922" />
+        <img src="https://raw.githubusercontent.com/Nexus-Studios-LK/.github/main/assets/gh-archy.svg" width="175" alt="GitHub @archy9922" />
       </a>
     </td>
     <td align="center" width="25%">
@@ -89,9 +86,9 @@
       <strong>A v a r Y</strong>
       <br />
       <sub>Developer</sub>
-      <br />
+      <br /><br />
       <a href="https://github.com/tharindu-thilakarathne-01">
-        <img src="https://img.shields.io/badge/@tharindu--thilakarathne--01-0d1117?style=flat-square&logo=github&logoColor=a3e635" alt="GitHub @tharindu-thilakarathne-01" />
+        <img src="https://raw.githubusercontent.com/Nexus-Studios-LK/.github/main/assets/gh-avary.svg" width="175" alt="GitHub @tharindu-thilakarathne-01" />
       </a>
     </td>
   </tr>
@@ -103,19 +100,9 @@
 
 ### 🛠️ Tech Stack & Tools
 
-<div align="center">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/Lua-2C2D72?style=flat-square&logo=lua&logoColor=white" alt="Lua" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white" alt="Three.js" />
-  <img src="https://img.shields.io/badge/Blender-F5792A?style=flat-square&logo=blender&logoColor=white" alt="Blender" />
-  <img src="https://img.shields.io/badge/Tebex-0D1117?style=flat-square&logo=shopify&logoColor=a3e635" alt="Tebex" />
-</div>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Nexus-Studios-LK/.github/main/assets/nexus-tech.svg" alt="Tech Stack: JavaScript, TypeScript, React, Node.js, HTML5, CSS3, Tailwind CSS, Python, Lua, Three.js 3D, Blender, Tebex Storefronts" width="100%" />
+</p>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/Nexus-Studios-LK/.github/main/assets/nexus-divider.svg" alt="" width="100%" />
@@ -127,6 +114,8 @@
 - 🛒 **Tebex Storefronts & Custom Systems:** Built for game & web communities
 - 🇱🇰 **Based in:** Sri Lanka
 
-<div align="center">
-  <sub>Crafted with precision by <strong>Nexus Studios</strong> ⚡</sub>
-</div>
+<br />
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Nexus-Studios-LK/.github/main/assets/nexus-footer.svg" alt="Crafted with precision by Nexus Studios" width="100%" />
+</p>
