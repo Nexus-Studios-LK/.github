@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 248" width="840" height="248">
+  <defs>
+    <linearGradient id="sweep" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#a3e635" stop-opacity="0" />
+      <stop offset="50%" stop-color="#bef264" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#a3e635" stop-opacity="0" />
+    </linearGradient>
+    <clipPath id="c1"><rect x="4" y="4" width="406" height="114" rx="14" /></clipPath>
+    <clipPath id="c2"><rect x="430" y="4" width="406" height="114" rx="14" /></clipPath>
+    <clipPath id="c3"><rect x="4" y="130" width="406" height="114" rx="14" /></clipPath>
+    <clipPath id="c4"><rect x="430" y="130" width="406" height="114" rx="14" /></clipPath>
+  </defs>
+  <style>
+    .card { fill: #0d1117; stroke: #1e293b; stroke-width: 1.5; }
+    .glow-border { fill: none; stroke: #a3e635; stroke-width: 1.5; stroke-opacity: 0; }
+    .gb1 { animation: cardGlow 8s ease-in-out infinite 0s; }
+    .gb2 { animation: cardGlow 8s ease-in-out infinite 2s; }
+    .gb3 { animation: cardGlow 8s ease-in-out infinite 4s; }
+    .gb4 { animation: cardGlow 8s ease-in-out infinite 6s; }
+    .icon-bg { fill: #131c24; stroke: #a3e635; stroke-opacity: 0.45; stroke-width: 1.2; }
+    .icon-stroke { fill: none; stroke: #a3e635; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+    .float1 { animation: floatY 3.2s ease-in-out infinite 0s; }
+    .float2 { animation: floatY 3.2s ease-in-out infinite 0.8s; }
+    .float3 { animation: floatY 3.2s ease-in-out infinite 1.6s; }
+    .float4 { animation: floatY 3.2s ease-in-out infinite 2.4s; }
+    .title {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 15px; font-weight: 700; fill: #f8fafc; letter-spacing: 0.3px;
+    }
+    .desc {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 12.5px; font-weight: 400; fill: #94a3b8;
+    }
+    .tag {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 10.5px; font-weight: 700; fill: #a3e635; letter-spacing: 0.8px;
+    }
+    @keyframes cardGlow {
+      0%, 100% { stroke-opacity: 0.12; }
+      25% { stroke-opacity: 0.85; }
+      50% { stroke-opacity: 0.12; }
+    }
+    @keyframes floatY {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-2.5px); }
+    }
+  </style>
+
+  <!-- Card 1: Web Development -->
+  <rect class="card" x="4" y="4" width="406" height="114" rx="14" />
+  <rect class="glow-border gb1" x="4" y="4" width="406" height="114" rx="14" />
+  <g clip-path="url(#c1)">
+    <rect x="-140" y="4" width="140" height="2.5" fill="url(#sweep)">
+      <animate attributeName="x" from="-140" to="420" dur="3.5s" repeatCount="indefinite" />
+    </rect>
+  </g>
+  <g class="float1">
+    <rect class="icon-bg" x="22" y="22" width="44" height="44" rx="11" />
+    <polyline class="icon-stroke" points="37,38 31,44 37,50" />
+    <polyline class="icon-stroke" points="51,38 57,44 51,50" />
+    <line class="icon-stroke" x1="46" y1="36" x2="42" y2="52" />
+  </g>
+  <text class="tag" x="80" y="34">01 • FULL-STACK</text>
+  <text class="title" x="80" y="55">Web Development &amp; UI/UX</text>
+  <text class="desc" x="80" y="79">Modern React &amp; Node platforms, sleek dashboards,</text>
+  <text class="desc" x="80" y="97">REST/WebSocket APIs, and responsive portals.</text>
+
+  <!-- Card 2: Game Development -->
+  <rect class="card" x="430" y="4" width="406" height="114" rx="14" />
+  <rect class="glow-border gb2" x="430" y="4" width="406" height="114" rx="14" />
+  <g clip-path="url(#c2)">
+    <rect x="290" y="4" width="140" height="2.5" fill="url(#sweep)">
+      <animate attributeName="x" from="290" to="850" dur="3.5s" begin="0.9s" repeatCount="indefinite" />
+    </rect>
+  </g>
+  <g class="float2">
+    <rect class="icon-bg" x="448" y="22" width="44" height="44" rx="11" />
+    <rect class="icon-stroke" x="457" y="36" width="26" height="16" rx="5" />
+    <line class="icon-stroke" x1="463" y1="44" x2="469" y2="44" />
+    <line class="icon-stroke" x1="466" y1="41" x2="466" y2="47" />
+    <circle cx="476" cy="42" r="1.4" fill="#a3e635" />
+    <circle cx="479" cy="46" r="1.4" fill="#a3e635" />
+  </g>
+  <text class="tag" x="506" y="34">02 • INTERACTIVE</text>
+  <text class="title" x="506" y="55">Game Dev &amp; 3D Worlds</text>
+  <text class="desc" x="506" y="79">Multiplayer servers, custom gameplay mechanics,</text>
+  <text class="desc" x="506" y="97">Three.js WebGL worlds &amp; Blender 3D assets.</text>
+
+  <!-- Card 3: Tebex Storefronts -->
+  <rect class="card" x="4" y="130" width="406" height="114" rx="14" />
+  <rect class="glow-border gb3" x="4" y="130" width="406" height="114" rx="14" />
+  <g clip-path="url(#c3)">
+    <rect x="-140" y="130" width="140" height="2.5" fill="url(#sweep)">
+      <animate attributeName="x" from="-140" to="420" dur="3.5s" begin="1.8s" repeatCount="indefinite" />
+    </rect>
+  </g>
+  <g class="float3">
+    <rect class="icon-bg" x="22" y="148" width="44" height="44" rx="11" />
+    <path class="icon-stroke" d="M34,165 L54,165 L52,181 L36,181 Z" />
+    <path class="icon-stroke" d="M39,165 C39,159 49,159 49,165" />
+  </g>
+  <text class="tag" x="80" y="160">03 • COMMERCE</text>
+  <text class="title" x="80" y="181">Tebex Storefronts &amp; Systems</text>
+  <text class="desc" x="80" y="205">Custom Tebex webstore themes, VIP shop UIs,</text>
+  <text class="desc" x="80" y="223">automated fulfillment &amp; checkout integrations.</text>
+
+  <!-- Card 4: Automation & Tooling -->
+  <rect class="card" x="430" y="130" width="406" height="114" rx="14" />
+  <rect class="glow-border gb4" x="430" y="130" width="406" height="114" rx="14" />
+  <g clip-path="url(#c4)">
+    <rect x="290" y="130" width="140" height="2.5" fill="url(#sweep)">
+      <animate attributeName="x" from="290" to="850" dur="3.5s" begin="2.7s" repeatCount="indefinite" />
+    </rect>
+  </g>
+  <g class="float4">
+    <rect class="icon-bg" x="448" y="148" width="44" height="44" rx="11" />
+    <polygon class="icon-stroke" points="472,158 463,172 470,172 468,182 477,168 470,168" />
+  </g>
+  <text class="tag" x="506" y="160">04 • INFRASTRUCTURE</text>
+  <text class="title" x="506" y="181">Bots, Cloud &amp; Automation</text>
+  <text class="desc" x="506" y="205">Custom Discord bots, CI/CD sync pipelines,</text>
+  <text class="desc" x="506" y="223">security tooling &amp; scalable backend services.</text>
+</svg>

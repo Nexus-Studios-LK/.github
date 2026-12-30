@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 104" width="840" height="104">
+  <style>
+    .bg { fill: #0d1117; stroke: #1e293b; stroke-width: 1.5; }
+    .pill { fill: #131a22; stroke: #273445; stroke-width: 1.2; }
+    .dot { fill: #a3e635; }
+    .txt {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 12.5px; font-weight: 600; fill: #e2e8f0;
+    }
+    .p1 { animation: glowPill 4.4s ease-in-out infinite 0.0s; }
+    .p2 { animation: glowPill 4.4s ease-in-out infinite 0.4s; }
+    .p3 { animation: glowPill 4.4s ease-in-out infinite 0.8s; }
+    .p4 { animation: glowPill 4.4s ease-in-out infinite 1.2s; }
+    .p5 { animation: glowPill 4.4s ease-in-out infinite 1.6s; }
+    .p6 { animation: glowPill 4.4s ease-in-out infinite 2.0s; }
+    .p7 { animation: glowPill 4.4s ease-in-out infinite 2.4s; }
+    .p8 { animation: glowPill 4.4s ease-in-out infinite 2.8s; }
+    .p9 { animation: glowPill 4.4s ease-in-out infinite 3.2s; }
+    .p10 { animation: glowPill 4.4s ease-in-out infinite 3.6s; }
+    .p11 { animation: glowPill 4.4s ease-in-out infinite 4.0s; }
+    @keyframes glowPill {
+      0%, 100% { stroke: #273445; fill: #131a22; }
+      20% { stroke: #a3e635; fill: #17231a; }
+      45% { stroke: #273445; fill: #131a22; }
+    }
+  </style>
+
+  <rect class="bg" x="2" y="2" width="836" height="100" rx="14" />
+
+  <!-- Row 1: 6 pills -->
+  <rect class="pill p1" x="24" y="16" width="124" height="30" rx="8" />
+  <circle class="dot" cx="38" cy="31" r="3.5" /><text class="txt" x="49" y="35">JavaScript</text>
+
+  <rect class="pill p2" x="158" y="16" width="124" height="30" rx="8" />
+  <circle class="dot" cx="172" cy="31" r="3.5" /><text class="txt" x="183" y="35">TypeScript</text>
+
+  <rect class="pill p3" x="292" y="16" width="108" height="30" rx="8" />
+  <circle class="dot" cx="306" cy="31" r="3.5" /><text class="txt" x="317" y="35">React</text>
+
+  <rect class="pill p4" x="410" y="16" width="114" height="30" rx="8" />
+  <circle class="dot" cx="424" cy="31" r="3.5" /><text class="txt" x="435" y="35">Node.js</text>
+
+  <rect class="pill p5" x="534" y="16" width="136" height="30" rx="8" />
+  <circle class="dot" cx="548" cy="31" r="3.5" /><text class="txt" x="559" y="35">HTML5 / CSS3</text>
+
+  <rect class="pill p6" x="680" y="16" width="136" height="30" rx="8" />
+  <circle class="dot" cx="694" cy="31" r="3.5" /><text class="txt" x="705" y="35">Tailwind CSS</text>
+
+  <!-- Row 2: 5 pills centered -->
+  <rect class="pill p7" x="86" y="56" width="108" height="30" rx="8" />
+  <circle class="dot" cx="100" cy="71" r="3.5" /><text class="txt" x="111" y="75">Python</text>
+
+  <rect class="pill p8" x="204" y="56" width="96" height="30" rx="8" />
+  <circle class="dot" cx="218" cy="71" r="3.5" /><text class="txt" x="229" y="75">Lua</text>
+
+  <rect class="pill p9" x="310" y="56" width="128" height="30" rx="8" />
+  <circle class="dot" cx="324" cy="71" r="3.5" /><text class="txt" x="335" y="75">Three.js 3D</text>
+
+  <rect class="pill p10" x="448" y="56" width="118" height="30" rx="8" />
+  <circle class="dot" cx="462" cy="71" r="3.5" /><text class="txt" x="473" y="75">Blender</text>
+
+  <rect class="pill p11" x="576" y="56" width="178" height="30" rx="8" />
+  <circle class="dot" cx="590" cy="71" r="3.5" /><text class="txt" x="601" y="75">Tebex Storefronts</text>
+</svg>
